@@ -14,4 +14,4 @@ Download prebuilt binaries and a basic layout from [here](https://github.com/ide
 * Be sure to have the computer and the mobile client connected to the same network.
 * Open up the client app. It will look for the server in the IP range 192.168.1.xxx and the 8888 port.
  * If it doesn't get any response from the server, it will show a screen to insert the IP and the port manually.
-* You can configure your [layout](#layout-file) by hand or using the [editor](#editor)
+* You can configure your [layout](https://github.com/ideckia/ideckia/wiki/Concepts#layout-file) by hand or using the [editor](https://github.com/ideckia/ideckia/wiki/Editor)
