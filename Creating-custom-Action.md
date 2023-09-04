@@ -38,14 +38,14 @@ class SimpleAction {
         return new Promise((resolve, reject) => {
             currentState.text = `Clicked at ${Date.now()}`;
             this.server.dialog.info('Extra! Extra!', `A simple hello from a simple action! My name is [${this.props.name}]!`);
-            resolve(currentState);
+            resolve({state: currentState});
         });
     }
 
     // Method called when the item is long pressed in the client
     onLongPress(currentState) {
         return new Promise((resolve, reject) => {
-            resolve(currentState);
+            resolve({state: currentState});
         });
     }
 
